@@ -35,7 +35,8 @@ C++ | C# | Kotlin | Python | Unity | Android Jetpack Compose | YOLO | IoT | ESP3
 
    ![Assemblr](/assets/img/imajination_2026_1.jpg)  
    ![Assemblr](/assets/img/imajination_2026_3.jpg)  
-   ![Assemblr](/assets/img/imajination_2026_2.jpg)
+   ![Assemblr](/assets/img/imajination_2026_2.jpg)  
+   ![Assemblr](/assets/img/imajination_2026_4.png)
 
    Referensi:  
    [Karya](https://www.youtube.com/watch?v=VvL41FjYbQs)  
